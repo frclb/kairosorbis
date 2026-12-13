@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kairos Orbis</title>
+  <link rel="icon" href="assets/icon-64.png">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>
+    (function () {
+      var langs = ["tr","en","de","fr","es","pt"];
+      var prefs = navigator.languages || [navigator.language || 'en'];
+      for (var i = 0; i < prefs.length; i++) {
+        var l = (prefs[i] || '').slice(0, 2).toLowerCase();
+        if (langs.indexOf(l) >= 0) { location.replace(l + '/'); return; }
+      }
+      location.replace('en/');
+    })();
+  </script>
+</head>
+<body>
+  <main class="hero"><h1>Kairos Orbis</h1><ul class="plain">
+<li><a href="tr/">Türkçe</a></li>
+<li><a href="en/">English</a></li>
+<li><a href="de/">Deutsch</a></li>
+<li><a href="fr/">Français</a></li>
+<li><a href="es/">Español</a></li>
+<li><a href="pt/">Português</a></li>
+  </ul></main>
+</body>
+</html>
